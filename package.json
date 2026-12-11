@@ -1,17 +1,21 @@
 {
   "name": "refract",
-  "private": true,
   "version": "1.0.0",
+  "description": "Interactive AI engineering portfolio with live project demos and a PDF portfolio studio.",
+  "private": true,
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview --port 4173",
     "pdf": "node scripts/build-pdfs.mjs",
-    "build:all": "npm run build && npm run pdf"
+    "build:all": "npm run build && npm run pdf",
+    "capture": "node scripts/capture-print-assets.mjs",
+    "record-loop": "node scripts/record-loop.mjs"
   },
   "dependencies": {
     "@fontsource-variable/jetbrains-mono": "^5.3.1",
+    "@fontsource-variable/manrope": "^5.2.0",
     "@fontsource-variable/unbounded": "^5.3.1",
     "@fontsource/noto-sans-javanese": "^5.3.1",
     "qrcode": "^1.5.4",
@@ -19,7 +23,6 @@
     "three": "^0.187.0"
   },
   "devDependencies": {
-    "@fontsource-variable/manrope": "^5.2.0",
     "@types/qrcode": "^1.5.5",
     "@types/three": "^0.187.0",
     "playwright-core": "^1.65.2",

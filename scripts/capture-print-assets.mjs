@@ -1,6 +1,6 @@
 // Captures the real visuals the PDF slides use: a still frame of each project's live demo
 // (drawn from the project's own data or reported numbers) and screenshots of the live apps.
-// Needs the dev server (npm run dev, port 5178). Run: node scripts/capture-print-assets.mjs
+// Needs the dev server (npm run dev, port 5173; override with DEV_URL). Run: node scripts/capture-print-assets.mjs
 import { chromium } from 'playwright-core';
 import { mkdir, readFile } from 'node:fs/promises';
 import { resolve, dirname } from 'node:path';
@@ -10,7 +10,7 @@ const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const out = resolve(root, 'public/img/print');
 await mkdir(out, { recursive: true });
 const { projects } = JSON.parse(await readFile(resolve(root, 'src/content/portfolio.json'), 'utf8'));
-const DEV = process.env.DEV_URL || 'http://localhost:5178/';
+const DEV = process.env.DEV_URL || 'http://localhost:5173/';
 const APPS = { 'cmre-sentra': 'https://www.sentrahub.tech/#/', 'plant-classification': 'https://jelajah-kebun.vercel.app/' };
 
 const browser = await chromium.launch({ channel: 'msedge', args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader'] });
