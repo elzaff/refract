@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fazle Mawla Wahyuhanda · Portfolio</title>
+  <meta name="description" content="Portfolio of Fazle Mawla Wahyuhanda, Artificial Intelligence Engineering student at ITS: computer vision, medical imaging, LLM systems, forecasting, and computational biology." />
+  <meta name="theme-color" content="#c3c6cb" />
+  <meta property="og:title" content="Fazle Mawla Wahyuhanda · Portfolio" />
+  <meta property="og:description" content="Projects, research, and results by Fazle Mawla Wahyuhanda." />
+  <meta property="og:image" content="img/og.jpg" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <script>try{var t=localStorage.getItem('refract:theme');document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(e){document.documentElement.dataset.theme='light'}</script>
+</head>
+<body class="is-intro" id="top" data-view="home">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <section class="stage" data-stage aria-label="The crystal">
+    <canvas class="stage-canvas" data-canvas aria-hidden="true"></canvas>
+    <div class="stage-fallback" data-fallback hidden>
+      <video data-fallback-video muted loop playsinline preload="none" poster="media/prism-loop-poster.jpg" aria-hidden="true">
+        <source src="media/prism-loop.mp4" type="video/mp4" />
+      </video>
+    </div>
+
+    <div class="intro" data-intro>
+      <p class="intro-line">Intelligence begins with <em>curiosity.</em></p>
+      <p class="intro-cue" aria-hidden="true">Tap the crystal</p>
+    </div>
+    <button class="intro-hit" type="button" data-awaken aria-label="Wake the crystal"></button>
+    <button class="pill skip-intro" type="button" data-skip>Skip intro</button>
+
+    <div class="hero" data-hero>
+      <h1 class="hero-title" tabindex="-1">
+        <span class="line"><span>Refracting data</span></span>
+        <span class="line"><span><em>into intelligence.</em></span></span>
+      </h1>
+      <p class="hero-id" data-hero-id></p>
+    </div>
+
+    <nav class="fan" data-fan aria-label="Where to go"></nav>
+  </section>
+
+  <div class="burst" data-burst aria-hidden="true"></div>
+
+  <main id="main">
+    <section class="view projects" id="projects" data-view-id="projects" hidden></section>
+    <section class="view journey" id="journey" data-view-id="journey" hidden></section>
+    <section class="view recognition" id="recognition" data-view-id="recognition" hidden></section>
+    <section class="view about" id="about" data-view-id="about" hidden></section>
+  </main>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

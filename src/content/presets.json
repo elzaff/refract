@@ -1,0 +1,40 @@
+{
+  "sections": [
+    { "id": "cover", "label": "Cover" },
+    { "id": "about", "label": "About" },
+    { "id": "experience", "label": "Experience" },
+    { "id": "projects", "label": "Projects" },
+    { "id": "research", "label": "Research questions" },
+    { "id": "achievements", "label": "Recognition" },
+    { "id": "contact", "label": "Contact" }
+  ],
+  "presets": [
+    {
+      "id": "professional",
+      "label": "Professional",
+      "audience": "Recruiters and hiring managers. Selected projects, experience, recognition.",
+      "format": "visual",
+      "detail": "concise",
+      "sections": ["cover", "about", "experience", "projects", "achievements", "contact"],
+      "projects": "featured"
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "audience": "Researchers and technical reviewers. Questions, methods, results, limitations.",
+      "format": "technical",
+      "detail": "detailed",
+      "sections": ["cover", "about", "research", "projects", "contact"],
+      "projects": "dimension:research"
+    },
+    {
+      "id": "complete",
+      "label": "Complete",
+      "audience": "Everything in the portfolio, every project.",
+      "format": "visual",
+      "detail": "detailed",
+      "sections": ["cover", "about", "experience", "projects", "research", "achievements", "contact"],
+      "projects": "all"
+    }
+  ]
+}

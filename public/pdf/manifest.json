@@ -1,0 +1,165 @@
+{
+  "generated": "2026-12-11",
+  "files": [
+    {
+      "file": "pdf/Fazle-Portfolio-professional-visual.pdf",
+      "title": "Professional portfolio",
+      "preset": "professional",
+      "format": "visual",
+      "pages": 11,
+      "bytes": 13875280
+    },
+    {
+      "file": "pdf/Fazle-Portfolio-professional-technical.pdf",
+      "title": "Professional portfolio",
+      "preset": "professional",
+      "format": "technical",
+      "pages": 8,
+      "bytes": 6149812
+    },
+    {
+      "file": "pdf/Fazle-Portfolio-research-visual.pdf",
+      "title": "Research portfolio",
+      "preset": "research",
+      "format": "visual",
+      "pages": 10,
+      "bytes": 12988959
+    },
+    {
+      "file": "pdf/Fazle-Portfolio-research-technical.pdf",
+      "title": "Research portfolio",
+      "preset": "research",
+      "format": "technical",
+      "pages": 10,
+      "bytes": 8301445
+    },
+    {
+      "file": "pdf/Fazle-Portfolio-complete-visual.pdf",
+      "title": "Complete portfolio",
+      "preset": "complete",
+      "format": "visual",
+      "pages": 20,
+      "bytes": 33443102
+    },
+    {
+      "file": "pdf/Fazle-Portfolio-complete-technical.pdf",
+      "title": "Complete portfolio",
+      "preset": "complete",
+      "format": "technical",
+      "pages": 20,
+      "bytes": 20158496
+    },
+    {
+      "file": "pdf/Fazle-CaseStudy-cmre-sentra.pdf",
+      "title": "CMRE and SENTRA case study",
+      "project": "cmre-sentra",
+      "format": "technical",
+      "pages": 1,
+      "bytes": 2227620
+    },
+    {
+      "file": "pdf/Fazle-CaseStudy-plant-classification.pdf",
+      "title": "Plant species from scratch case study",
+      "project": "plant-classification",
+      "format": "technical",
+      "pages": 1,
+      "bytes": 630447
+    },
+    {
+      "file": "pdf/Fazle-CaseStudy-osteojepa.pdf",
+      "title": "OsteoJEPA case study",
+      "project": "osteojepa",
+      "format": "technical",
+      "pages": 1,
+      "bytes": 470962
+    },
+    {
+      "file": "pdf/Fazle-CaseStudy-brain-tumor-segmentation.pdf",
+      "title": "Brain tumor segmentation with missing MRI case study",
+      "project": "brain-tumor-segmentation",
+      "format": "technical",
+      "pages": 1,
+      "bytes": 1368463
+    },
+    {
+      "file": "pdf/Fazle-CaseStudy-llm-routing.pdf",
+      "title": "Cost-aware LLM routing case study",
+      "project": "llm-routing",
+      "format": "technical",
+      "pages": 1,
+      "bytes": 410976
+    },
+    {
+      "file": "pdf/Fazle-CaseStudy-cd-ter.pdf",
+      "title": "CD-TER case study",
+      "project": "cd-ter",
+      "format": "technical",
+      "pages": 1,
+      "bytes": 446389
+    },
+    {
+      "file": "pdf/Fazle-CaseStudy-xray-to-ct.pdf",
+      "title": "Chest X-ray to 3D CT case study",
+      "project": "xray-to-ct",
+      "format": "technical",
+      "pages": 1,
+      "bytes": 400156
+    },
+    {
+      "file": "pdf/Fazle-CaseStudy-posture-screening.pdf",
+      "title": "Sitting posture screening case study",
+      "project": "posture-screening",
+      "format": "technical",
+      "pages": 1,
+      "bytes": 791179
+    },
+    {
+      "file": "pdf/Fazle-CaseStudy-cinema-forecasting.pdf",
+      "title": "Cinema ticket demand case study",
+      "project": "cinema-forecasting",
+      "format": "technical",
+      "pages": 1,
+      "bytes": 2598031
+    },
+    {
+      "file": "pdf/Fazle-CaseStudy-paddy-property.pdf",
+      "title": "Paddy fields and property prices case study",
+      "project": "paddy-property",
+      "format": "technical",
+      "pages": 1,
+      "bytes": 4353180
+    },
+    {
+      "file": "pdf/Fazle-CaseStudy-go-judi.pdf",
+      "title": "GO-JUDI case study",
+      "project": "go-judi",
+      "format": "technical",
+      "pages": 1,
+      "bytes": 383718
+    },
+    {
+      "file": "pdf/Fazle-CaseStudy-customer-analytics.pdf",
+      "title": "Customer experience analytics case study",
+      "project": "customer-analytics",
+      "format": "technical",
+      "pages": 1,
+      "bytes": 432421
+    },
+    {
+      "file": "pdf/Fazle-CaseStudy-mapan.pdf",
+      "title": "MAPAN case study",
+      "project": "mapan",
+      "format": "technical",
+      "pages": 1,
+      "bytes": 1247791
+    },
+    {
+      "file": "pdf/Fazle-CaseStudy-javanese-ocr.pdf",
+      "title": "Javanese script OCR case study",
+      "project": "javanese-ocr",
+      "format": "technical",
+      "pages": 1,
+      "bytes": 399430
+    }
+  ]
+}

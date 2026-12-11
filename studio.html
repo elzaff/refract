@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio Studio · Fazle Mawla Wahyuhanda</title>
+  <meta name="description" content="Build a PDF portfolio from the projects you choose." />
+  <meta name="theme-color" content="#f7f7f5" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <script>try{var t=localStorage.getItem('refract:theme');document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(e){document.documentElement.dataset.theme='light'}</script>
+</head>
+<body class="page-studio">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <main id="main" class="studio">
+    <div class="studio-panel">
+      <header class="studio-head">
+        <h1>Capture your spectrum</h1>
+        <p>Choose what goes in, preview it, then save the PDF. Nothing to sign up for.</p>
+      </header>
+      <form class="studio-form" data-form novalidate>
+        <fieldset>
+          <legend>Start from</legend>
+          <div class="presets" data-presets></div>
+        </fieldset>
+        <fieldset>
+          <legend>Format</legend>
+          <div class="seg">
+            <label><input type="radio" name="format" value="visual" /><span><strong>Visual</strong><small>A4 landscape, large images</small></span></label>
+            <label><input type="radio" name="format" value="technical" /><span><strong>Technical</strong><small>A4 portrait, full case studies</small></span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Text</legend>
+          <div class="seg">
+            <label><input type="radio" name="detail" value="concise" /><span><strong>Concise</strong><small>Key points and results</small></span></label>
+            <label><input type="radio" name="detail" value="detailed" /><span><strong>Detailed</strong><small>Method, limitations, everything</small></span></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Sections</legend>
+          <div class="checks" data-sections></div>
+        </fieldset>
+        <fieldset>
+          <legend>Projects <span class="legend-count" data-project-count></span></legend>
+          <div class="proj-tools">
+            <button type="button" class="text-btn" data-use-collection>Use my collection</button>
+            <button type="button" class="text-btn" data-select="all">Select all</button>
+            <button type="button" class="text-btn" data-select="none">Clear</button>
+          </div>
+          <p class="hint" data-collection-hint></p>
+          <ol class="proj-list" data-projects></ol>
+        </fieldset>
+      </form>
+      <div class="studio-actions">
+        <a class="btn btn-primary" data-generate target="_blank" rel="noopener">Generate PDF</a>
+        <p class="hint">Opens the print-ready document. Choose “Save as PDF” in the print dialog to keep the file.</p>
+      </div>
+      <div class="ready" data-ready hidden>
+        <h2>Ready-made PDFs</h2>
+        <ul data-ready-list></ul>
+      </div>
+    </div>
+    <section class="studio-preview" aria-label="Preview">
+      <div class="preview-bar"><span data-preview-label>Preview</span><a class="text-btn" data-open-preview target="_blank" rel="noopener">Open full size</a></div>
+      <iframe data-preview title="Portfolio preview"></iframe>
+    </section>
+  </main>
+  <script type="module" src="/src/studio.ts"></script>
+</body>
+</html>

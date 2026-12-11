@@ -1,0 +1,1436 @@
+{
+  "site": {
+    "tagline": "Refracting data into intelligence.",
+    "url": "https://elzaff.github.io/refract/",
+    "urlConfirmed": false,
+    "edition": "December 2026"
+  },
+  "profile": {
+    "name": "Fazle Mawla Wahyuhanda",
+    "shortName": "Fazle",
+    "role": "Artificial Intelligence Engineering student",
+    "identities": [
+      "AI Engineering student, ITS",
+      "Machine learning",
+      "Computer vision",
+      "NLP"
+    ],
+    "location": "Surabaya, Indonesia",
+    "intro": "I build machine learning systems end to end, from data preparation and model development to evaluation and deployment, across computer vision, medical imaging, language, and forecasting.",
+    "portrait": {
+      "src": "img/portrait.jpg",
+      "alt": "Portrait of Fazle Mawla Wahyuhanda in a laboratory jacket, against a pale gray backdrop"
+    },
+    "email": "5054241020@student.its.ac.id",
+    "links": [
+      {
+        "label": "GitHub",
+        "href": "https://github.com/elzaff",
+        "text": "github.com/elzaff"
+      },
+      {
+        "label": "LinkedIn",
+        "href": "https://www.linkedin.com/in/fazlemawla",
+        "text": "linkedin.com/in/fazlemawla"
+      }
+    ]
+  },
+  "about": {
+    "statement": "I like problems where the obvious score is lying, and the work is finding out why.",
+    "paragraphs": [
+      "I study Artificial Intelligence Engineering at Institut Teknologi Sepuluh Nopember in Surabaya (GPA 3.76 of 4.00, expected graduation June 2028).",
+      "Most of my work starts from messy, real data: compressed field photos, radiographs from thousands of patients, crawled web pages, satellite tiles. I care most about validation that tracks the real test, and about saying plainly when a method failed.",
+      "In 2026 I led four of six national data science teams, won 1st place at DateraQuest 2.0, and finished an AI research internship spanning four projects from 3D brain MRI segmentation to cost-aware LLM routing."
+    ],
+    "principles": [
+      {
+        "title": "Validate against the real test",
+        "text": "Build validation panels that behave like the hidden data, so local scores mean something."
+      },
+      {
+        "title": "Choose the cheaper model when it is enough",
+        "text": "A 0.913 TF-IDF classifier that runs in 0.13 min beat a 0.973 transformer that needed 20 min on a GPU for a scheduled pipeline."
+      },
+      {
+        "title": "Ship what works, document what did not",
+        "text": "When an age-conditioned JEPA failed, I diagnosed why and shipped the calibrated classifier instead."
+      }
+    ],
+    "education": {
+      "school": "Institut Teknologi Sepuluh Nopember (ITS)",
+      "degree": "Bachelor of Artificial Intelligence Engineering",
+      "period": "Jun 2024 – Jun 2028 (expected)",
+      "gpa": "3.76 / 4.00",
+      "coursework": [
+        "Machine Learning",
+        "Deep Learning",
+        "Natural Language Processing",
+        "Computer Vision",
+        "Digital Image Processing",
+        "Data Mining",
+        "Computational Intelligence",
+        "Biomedical Informatics",
+        "Robotics"
+      ]
+    }
+  },
+  "dimensions": [
+    {
+      "id": "ai",
+      "label": "AI Engineering",
+      "color": "cyan"
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "color": "rose"
+    },
+    {
+      "id": "product",
+      "label": "Product & Innovation",
+      "color": "amber"
+    },
+    {
+      "id": "systems",
+      "label": "Software & Systems",
+      "color": "magenta"
+    }
+  ],
+  "experience": [
+    {
+      "id": "internship",
+      "period": "Aug 2026 – Dec 2026",
+      "role": "AI Research Intern (Kerja Praktik)",
+      "org": "",
+      "kind": "Research",
+      "summary": "Four applied research projects in medical imaging, LLM systems, and computer vision.",
+      "points": [
+        "3D brain tumor segmentation robust to missing MRI sequences (BraTS 2023).",
+        "Cost-aware LLM routing over three open-weight models, served behind an OpenAI-compatible API.",
+        "Training-free preprocessing for chest X-ray to 3D CT reconstruction in tuberculosis screening research.",
+        "Benchmark of 23 pose estimation models for sitting posture screening."
+      ],
+      "projects": [
+        "brain-tumor-segmentation",
+        "llm-routing",
+        "xray-to-ct",
+        "posture-screening"
+      ]
+    },
+    {
+      "id": "ise-mentor",
+      "period": "Sep 2026",
+      "role": "Data Science Mentor",
+      "org": "Information Systems Expo (ISE) 2026, Department of Information Systems, ITS",
+      "kind": "Mentoring",
+      "summary": "Mentored participants through a 5-day, 8-module data science bootcamp.",
+      "points": [
+        "Covered Python and exploratory analysis through regression, classification, Optuna tuning, clustering, and deep learning.",
+        "Prepared 10 mentor notebooks on 7 real-world datasets.",
+        "Guided participants from problem framing to final project delivery, reviewing modelling and evaluation choices."
+      ]
+    },
+    {
+      "id": "iimlab",
+      "period": "Jun 2026 – Present",
+      "role": "Laboratory Administrator",
+      "org": "Information Intelligent Management Laboratory (IIMLab), ITS",
+      "kind": "Organization",
+      "summary": "Administration, documentation, and member communication for the lab's research activities, seminars, and guest lectures.",
+      "points": [
+        "Coordinate agendas and records across lab members so research and teaching activities stay documented and on schedule."
+      ]
+    },
+    {
+      "id": "schematics",
+      "period": "Apr 2026 – Dec 2026",
+      "role": "Creative Design Director",
+      "org": "Schematics 2026",
+      "kind": "Leadership",
+      "summary": "Led the creative design division; promoted from Design Marketing Staff (2025).",
+      "points": [
+        "Delegated work across the design team and reviewed assets before publication.",
+        "Set the design guidelines that keep one visual identity across events, campaigns, and digital and print media."
+      ]
+    },
+    {
+      "id": "hmtc",
+      "period": "Jan 2026 – Dec 2026",
+      "role": "Secretary of Creative Media Information",
+      "org": "HMTC ITS 2026",
+      "kind": "Organization",
+      "summary": "Coordinated task delegation, scheduling, and progress tracking across all bureaus.",
+      "points": [
+        "Served as the main liaison between bureau heads and the executive board."
+      ]
+    },
+    {
+      "id": "earlier-creative",
+      "period": "2023 – 2025",
+      "role": "Earlier roles: creative and design",
+      "org": "Schematics ITS · ELITE x PESRAF · Heroes Day Esports ITS · Paradox Studio",
+      "kind": "Design",
+      "summary": "Campaign, branding, and illustration work before the ML focus.",
+      "points": [
+        "Design Marketing Staff, Schematics ITS (Apr – Dec 2025): visual campaigns for event promotion.",
+        "Creative Design Staff, ELITE x PESRAF (Apr – Oct 2025): event branding and engagement assets.",
+        "Media Creative Staff, Heroes Day Esports ITS (Mar – Dec 2025): social media and event branding.",
+        "Illustrator and Graphic Designer Intern, Paradox Studio, Semarang (May – Dec 2023): client illustrations on deadline."
+      ],
+      "roles": [
+        {
+          "role": "Design Marketing Staff",
+          "org": "Schematics ITS",
+          "period": "Apr 2025 – Dec 2025",
+          "point": "Visual campaigns for event promotion."
+        },
+        {
+          "role": "Creative Design Staff",
+          "org": "ELITE x PESRAF",
+          "period": "Apr 2025 – Oct 2025",
+          "point": "Event branding and engagement assets."
+        },
+        {
+          "role": "Media Creative Staff",
+          "org": "Heroes Day Esports ITS",
+          "period": "Mar 2025 – Dec 2025",
+          "point": "Social media and event branding."
+        },
+        {
+          "role": "Illustrator and Graphic Designer Intern",
+          "org": "Paradox Studio, Semarang",
+          "period": "May 2023 – Dec 2023",
+          "point": "Client illustrations on deadline."
+        }
+      ]
+    },
+    {
+      "id": "earlier-events",
+      "period": "2024 – 2025",
+      "role": "Earlier roles: events, administration, mentoring",
+      "org": "Gerigi x UKM Expo ITS · Inclenation · ATLAS x ILITS · Informatics Engineering Batch 2024 Committee",
+      "kind": "Organization",
+      "summary": "Committee work during the first years at ITS.",
+      "points": [
+        "Secretarial Staff, Gerigi x UKM Expo ITS (Jul – Aug 2025): participant records, mentor support.",
+        "Mentor Staff, Inclenation (Jun – Aug 2025): guided new students through faculty orientation.",
+        "Data Management Staff, ATLAS x ILITS (Nov 2024 – Feb 2025): attendance data and feedback evaluation reports.",
+        "Event Committee Member, Informatics Engineering Batch 2024 Committee (Oct 2024 – Dec 2025): scheduling and on-site logistics."
+      ],
+      "roles": [
+        {
+          "role": "Secretarial Staff",
+          "org": "Gerigi x UKM Expo ITS",
+          "period": "Jul 2025 – Aug 2025",
+          "point": "Participant records and mentor support."
+        },
+        {
+          "role": "Mentor Staff",
+          "org": "Inclenation",
+          "period": "Jun 2025 – Aug 2025",
+          "point": "Guided new students through faculty orientation."
+        },
+        {
+          "role": "Data Management Staff",
+          "org": "ATLAS x ILITS",
+          "period": "Nov 2024 – Feb 2025",
+          "point": "Attendance data and feedback evaluation reports."
+        },
+        {
+          "role": "Event Committee Member",
+          "org": "Informatics Engineering Batch 2024 Committee",
+          "period": "Oct 2024 – Dec 2025",
+          "point": "Scheduling and on-site logistics."
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "cmre-sentra",
+      "title": "CMRE and SENTRA",
+      "subtitle": "Source-bias-robust e-waste image clustering, shipped as a web app",
+      "category": "Computer Vision · Research · Product",
+      "dimensions": [
+        "research",
+        "product"
+      ],
+      "year": "2026",
+      "period": "Jul 2026 – Oct 2026",
+      "context": "1st Honorable Mention, Big Data Challenge, Satria Data 2026 (Team Lead)",
+      "featured": true,
+      "pdfLayout": "research",
+      "summary": "A label-free method that erases photo-source bias from vision foundation model embeddings, and a web app that flags e-waste category and hazardous status from a photo.",
+      "problem": "Embeddings from vision foundation models cluster e-waste photos by where the photo came from rather than what is in it, which breaks unsupervised grouping across sources.",
+      "role": "Team lead. Proposed Cross-Model Residual Erasure (CMRE) and deployed SENTRA.",
+      "methodology": "CMRE erases the source-bias direction from SigLIP2, DINOv3, and Perception Encoder embeddings without labels, then clusters 3,792 e-waste images into 16 groups with spectral clustering. Evaluated against 11 baselines and on an unseen external dataset.",
+      "architecture": [
+        "3,792 e-waste photos",
+        "SigLIP2 · DINOv3 · Perception Encoder",
+        "Cross-Model Residual Erasure",
+        "Spectral clustering, 16 groups",
+        "SENTRA: FastAPI on serverless GPU, PWA"
+      ],
+      "results": [
+        {
+          "label": "Cross-source consistency",
+          "before": 0.524,
+          "after": 0.975,
+          "better": "higher"
+        },
+        {
+          "label": "Consistency, unseen external dataset",
+          "before": 0.356,
+          "after": 0.956,
+          "better": "higher"
+        },
+        {
+          "label": "AMI",
+          "after": 0.917,
+          "better": "higher"
+        },
+        {
+          "label": "ARI across 100 seeds",
+          "after": 1,
+          "better": "higher"
+        },
+        {
+          "label": "OOD AUROC vs 11 baselines",
+          "after": 0.952,
+          "better": "higher"
+        },
+        {
+          "label": "Preliminary 3-class waste classifier, Macro-F1",
+          "after": 0.994,
+          "better": "higher",
+          "note": "42 errors on 5,308 validation images"
+        }
+      ],
+      "limitations": [],
+      "learnings": [],
+      "notes": [
+        "Documented in a scientific paper.",
+        "Preliminary round: 3-class waste classifier trained on 26,527 labelled images."
+      ],
+      "technologies": [
+        "SigLIP2",
+        "DINOv3",
+        "Perception Encoder",
+        "Spectral Clustering",
+        "FastAPI",
+        "Modal",
+        "PWA"
+      ],
+      "visuals": [
+        {
+          "src": "img/real/cmre-clusters.webp",
+          "alt": "Grid of e-waste photos grouped into one cluster",
+          "caption": "One cluster found by the CMRE pipeline, drawn from the e-waste photos.",
+          "type": "figure",
+          "evidence": true
+        },
+        {
+          "src": "img/real/bdc-cmre.webp",
+          "alt": "Slide explaining the three steps of Cross-Model Residual Erasure",
+          "caption": "How CMRE works, from the final deck.",
+          "type": "deck",
+          "evidence": true
+        },
+        {
+          "src": "img/real/bdc-results.webp",
+          "alt": "Slide comparing embedding clusters before and after CMRE",
+          "caption": "Before and after CMRE: consistency 0.524 to 0.975.",
+          "type": "deck",
+          "evidence": true
+        },
+        {
+          "src": "img/real/bdc-sentra.webp",
+          "alt": "Slide introducing the SENTRA e-waste sorting web app",
+          "caption": "SENTRA, the web app built on the pipeline.",
+          "type": "deck",
+          "evidence": true
+        }
+      ],
+      "links": [
+        {
+          "label": "SENTRA live app",
+          "href": "https://www.sentrahub.tech/#/"
+        },
+        {
+          "label": "Competition deck (PDF)",
+          "href": "decks/bdc-satria-data-2026.pdf"
+        }
+      ]
+    },
+    {
+      "id": "plant-classification",
+      "title": "Plant species from scratch",
+      "subtitle": "A 30-class classifier with no pretrained weights, tested on degraded photos",
+      "category": "Computer Vision · Competition",
+      "dimensions": [
+        "ai"
+      ],
+      "year": "2026",
+      "period": "Nov 2026 – Dec 2026",
+      "context": "1st Place, Machine Learning Competition, DateraQuest 2.0, Institut Teknologi Sumatera (Team Lead)",
+      "featured": true,
+      "pdfLayout": "systems",
+      "summary": "Led a 3-person team building a 30-class plant classifier from random initialization on 3,014 field photos, tested on 2,010 heavily compressed, partly grayscale photos.",
+      "problem": "Train from random initialization on a small set of clean field photos, then score on a test set that is heavily compressed and partly grayscale.",
+      "role": "Team lead of three. Designed the augmentation and validation scheme and the ensemble.",
+      "methodology": "Corruption-simulating augmentation, plus a validation scheme with clean, mild, and hard panels so local scores tracked the degraded test set. Final model: 9 CNNs, grayscale experts, and multi-scale TTA combined in a geometric-mean ensemble.",
+      "architecture": [
+        "3,014 field photos",
+        "Corruption-simulating augmentation",
+        "Clean / mild / hard validation panels",
+        "9 CNNs + grayscale experts",
+        "Multi-scale TTA, geometric-mean ensemble"
+      ],
+      "results": [
+        {
+          "label": "Macro-F1, public leaderboard",
+          "after": 0.938,
+          "better": "higher"
+        },
+        {
+          "label": "Macro-F1, private leaderboard",
+          "after": 0.829,
+          "better": "higher"
+        }
+      ],
+      "limitations": [
+        "Private score (0.829) sits well below public (0.938): the hidden split was harder than the public one."
+      ],
+      "learnings": [],
+      "technologies": [
+        "PyTorch",
+        "timm",
+        "OpenCV",
+        "Modal",
+        "Kaggle"
+      ],
+      "visuals": [
+        {
+          "src": "img/real/datera-cover.webp",
+          "alt": "Deck cover: Dua Sudut Pandang, Satu Kebun, team APL Padang, with a pitcher plant",
+          "caption": "Final deck cover, DateraQuest 2.0, team APL Padang.",
+          "type": "deck",
+          "evidence": true
+        },
+        {
+          "src": "img/real/datera-species.webp",
+          "alt": "Slide with a grid of the 30 plant species and train and test photo counts",
+          "caption": "The data: 3,014 train photos, 2,010 test photos, 30 species.",
+          "type": "deck",
+          "evidence": true
+        },
+        {
+          "src": "img/real/datera-gradcam.webp",
+          "alt": "Slide with Grad-CAM heatmaps on clean, mild and hard test photos",
+          "caption": "Where the model looks: Grad-CAM on clean, mild and hard photos.",
+          "type": "deck",
+          "evidence": true
+        },
+        {
+          "src": "img/real/datera-app.webp",
+          "alt": "Slide showing the Jelajah Kebun mobile app recognising a plant from one photo",
+          "caption": "Jelajah Kebun: the prototype app that names a plant from one photo.",
+          "type": "deck",
+          "evidence": true
+        },
+        {
+          "src": "img/cert/datera.jpg",
+          "alt": "DateraQuest 2.0 1st place certificate",
+          "caption": "Certificate, DateraQuest 2.0.",
+          "type": "certificate",
+          "evidence": true
+        }
+      ],
+      "links": [
+        {
+          "label": "Jelajah Kebun live app",
+          "href": "https://jelajah-kebun.vercel.app/"
+        },
+        {
+          "label": "Competition deck (PDF)",
+          "href": "decks/datera-apl-padang.pdf"
+        }
+      ],
+      "notes": [
+        "Prototype: Jelajah Kebun, a web app where a visitor photographs a plant and the model returns its top 3 species with a plant card."
+      ]
+    },
+    {
+      "id": "osteojepa",
+      "title": "OsteoJEPA",
+      "subtitle": "Age-aware pediatric wrist fracture triage",
+      "category": "Medical Imaging · Competition",
+      "dimensions": [
+        "ai",
+        "product"
+      ],
+      "year": "2026",
+      "period": "Jul 2026 – Aug 2026",
+      "context": "Semifinalist, Datathon 2026, RISTEK Fasilkom Universitas Indonesia",
+      "featured": true,
+      "pdfLayout": "product",
+      "summary": "A radiologist worklist triage system on 20,327 pediatric wrist radiographs from 6,091 patients.",
+      "problem": "Order a radiologist's worklist so likely fractures are read first, on pediatric wrists where anatomy changes with age.",
+      "role": "Built the triage system; tested the age-conditioned JEPA and diagnosed its failure.",
+      "methodology": "Study-level classifier with calibration, Faster R-CNN for fracture localization, and an age-conditioned self-supervised JEPA as an experiment. The calibrated classifier shipped behind FastAPI.",
+      "architecture": [
+        "20,327 radiographs, 6,091 patients",
+        "Vision Transformer classifier + calibration",
+        "Faster R-CNN localization",
+        "Worklist ranking",
+        "FastAPI on Modal"
+      ],
+      "results": [
+        {
+          "label": "Study-level AUROC",
+          "after": 0.958,
+          "better": "higher"
+        },
+        {
+          "label": "Calibration error",
+          "before": 0.092,
+          "after": 0.042,
+          "better": "lower"
+        },
+        {
+          "label": "Localization mAP@50",
+          "after": 0.83,
+          "better": "higher"
+        }
+      ],
+      "limitations": [
+        "The age-conditioned JEPA did not work; it was diagnosed and dropped in favour of the calibrated classifier."
+      ],
+      "learnings": [],
+      "notes": [
+        "Preliminary tasks: a graph recurrent traffic-speed forecaster over 1,260 road segments with event text (validation MSE 30.43), and next-click prediction on a Wikipedia link graph (0.744 accuracy, target-disjoint validation)."
+      ],
+      "technologies": [
+        "PyTorch",
+        "Vision Transformer",
+        "Faster R-CNN",
+        "FastAPI",
+        "Modal"
+      ],
+      "visuals": [
+        {
+          "src": "img/gen/proj-wrist.jpg",
+          "alt": "A wrist radiograph clipped to a glowing light box",
+          "caption": "Illustrative image, generated. Not a patient radiograph.",
+          "type": "illustration",
+          "evidence": false
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "brain-tumor-segmentation",
+      "title": "Brain tumor segmentation with missing MRI",
+      "subtitle": "A 3D pipeline that holds up when sequences are absent",
+      "category": "Medical Imaging · Research internship",
+      "dimensions": [
+        "research",
+        "ai"
+      ],
+      "year": "2026",
+      "period": "Aug 2026 – Dec 2026",
+      "context": "AI Research Intern (Kerja Praktik)",
+      "featured": true,
+      "pdfLayout": "research",
+      "summary": "A 3D brain tumor segmentation pipeline robust to missing MRI sequences, on BraTS 2023 with all 15 sequence combinations.",
+      "problem": "Clinical scans often miss sequences, especially the T1c contrast scan, and segmentation quality collapses without it.",
+      "role": "Built the pipeline during the research internship.",
+      "methodology": "Trained and evaluated on BraTS 2023 (387 patients) across all 15 combinations of available sequences; tested on 61 held-out patients over 3 seeds with significance testing.",
+      "architecture": [
+        "BraTS 2023, 387 patients",
+        "All 15 sequence combinations",
+        "3D segmentation network",
+        "61 held-out patients × 3 seeds"
+      ],
+      "results": [
+        {
+          "label": "Enhancing-tumor Dice without T1c",
+          "before": 35.9,
+          "after": 46.7,
+          "better": "higher",
+          "note": "p < 0.001"
+        },
+        {
+          "label": "Full-input Dice",
+          "before": 71.9,
+          "after": 76.5,
+          "better": "higher"
+        }
+      ],
+      "limitations": [],
+      "learnings": [],
+      "technologies": [
+        "PyTorch",
+        "3D segmentation",
+        "BraTS 2023"
+      ],
+      "visuals": [
+        {
+          "src": "img/real/brats-grid.webp",
+          "alt": "Brain MRI slices with predicted tumour regions for three models",
+          "caption": "Predicted tumour regions under missing-sequence settings, with Dice per model.",
+          "type": "figure",
+          "evidence": true
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub repository",
+          "href": "https://github.com/elzaff/rome-brats-ablation"
+        }
+      ]
+    },
+    {
+      "id": "llm-routing",
+      "title": "Cost-aware LLM routing",
+      "subtitle": "A verification-based router across three open-weight models",
+      "category": "LLM Systems · Research internship",
+      "dimensions": [
+        "systems",
+        "research"
+      ],
+      "year": "2026",
+      "period": "Aug 2026 – Dec 2026",
+      "context": "AI Research Intern (Kerja Praktik)",
+      "featured": true,
+      "pdfLayout": "systems",
+      "summary": "Benchmarked three open-weight models on 2,433 coding tasks (36,495 execution-verified generations) and built a router that beats the strongest single model at lower cost.",
+      "problem": "The strongest model is the most expensive; most coding tasks do not need it.",
+      "role": "Built the benchmark and the verification-based router; served it behind an OpenAI-compatible API.",
+      "methodology": "Execution-verified generations from three open-weight models across 2,433 coding tasks; the router escalates based on verification.",
+      "architecture": [
+        "2,433 coding tasks",
+        "3 open-weight models",
+        "36,495 execution-verified generations",
+        "Verification-based router",
+        "OpenAI-compatible API"
+      ],
+      "results": [
+        {
+          "label": "Pass rate, router vs strongest single model",
+          "before": 50.1,
+          "after": 52.1,
+          "unit": "%",
+          "better": "higher"
+        },
+        {
+          "label": "Cost vs strongest single model",
+          "after": 22,
+          "unit": "% lower",
+          "better": "higher"
+        }
+      ],
+      "limitations": [],
+      "learnings": [],
+      "technologies": [
+        "Open-weight LLMs",
+        "Code execution sandbox",
+        "OpenAI-compatible API"
+      ],
+      "visuals": [],
+      "links": [
+        {
+          "label": "GitHub repository",
+          "href": "https://github.com/elzaff/llm-routing-veridart-code"
+        }
+      ]
+    },
+    {
+      "id": "cd-ter",
+      "title": "CD-TER",
+      "subtitle": "Cryptic-pocket conformer selection for structure-based drug discovery",
+      "category": "Computational Biology · Academic",
+      "dimensions": [
+        "research"
+      ],
+      "year": "2026",
+      "period": "Nov 2026 – Present",
+      "context": "Biomedical Informatics Final Project, ITS",
+      "featured": true,
+      "pdfLayout": "research",
+      "summary": "Ranks protein conformers from a frozen generative model across 15 cryptic-pocket drug targets, for docking.",
+      "problem": "Docking scores favour large pockets, so conformer ranking rewards volume instead of a real binding pose.",
+      "role": "In a 4-person team, own docking, scoring, and the CD-TER selection method.",
+      "methodology": "Conformers from BioEmu, prepared with OpenMM, docked with AutoDock Vina. Pocket-volume bias removed from docking scores by contrastive reweighting against property-matched decoys.",
+      "architecture": [
+        "15 cryptic-pocket targets",
+        "BioEmu conformers (frozen)",
+        "OpenMM preparation",
+        "AutoDock Vina docking",
+        "Contrastive reweighting vs matched decoys"
+      ],
+      "results": [
+        {
+          "label": "Score correlation with pocket volume",
+          "before": 0.463,
+          "after": -0.014,
+          "better": "zero"
+        },
+        {
+          "label": "Mean ligand pose error",
+          "before": 11.7,
+          "after": 3.8,
+          "unit": "Å",
+          "better": "lower"
+        }
+      ],
+      "limitations": [
+        "Ongoing project; figures reflect the current state."
+      ],
+      "learnings": [],
+      "technologies": [
+        "BioEmu",
+        "OpenMM",
+        "AutoDock Vina",
+        "RDKit",
+        "PyTorch"
+      ],
+      "visuals": [
+        {
+          "src": "img/gen/proj-protein.jpg",
+          "alt": "Rendering of a protein as translucent ribbons with a small ligand in a pocket",
+          "caption": "Illustrative rendering, generated. Not a project structure.",
+          "type": "illustration",
+          "evidence": false
+        }
+      ],
+      "links": [
+        {
+          "label": "GitHub repository",
+          "href": "https://github.com/eycoo/bioemu-ligand-selection"
+        }
+      ]
+    },
+    {
+      "id": "xray-to-ct",
+      "title": "Chest X-ray to 3D CT",
+      "subtitle": "Training-free preprocessing for a pretrained diffusion model",
+      "category": "Medical Imaging · Research internship",
+      "dimensions": [
+        "research"
+      ],
+      "year": "2026",
+      "period": "Aug 2026 – Dec 2026",
+      "context": "AI Research Intern (Kerja Praktik)",
+      "featured": false,
+      "pdfLayout": "research",
+      "summary": "A training-free preprocessing pipeline for a pretrained diffusion model, in tuberculosis screening research.",
+      "problem": "Reconstruct 3D CT from a chest X-ray with a pretrained diffusion model, without retraining it.",
+      "role": "Designed the preprocessing pipeline.",
+      "methodology": "Training-free preprocessing in front of a pretrained diffusion model, evaluated on 80 held-out patients.",
+      "architecture": [
+        "Chest X-ray",
+        "Training-free preprocessing",
+        "Pretrained diffusion model",
+        "3D CT volume"
+      ],
+      "results": [
+        {
+          "label": "PSNR",
+          "before": 16.47,
+          "after": 17.99,
+          "unit": "dB",
+          "better": "higher"
+        },
+        {
+          "label": "Lung Dice",
+          "before": 0.799,
+          "after": 0.831,
+          "better": "higher"
+        }
+      ],
+      "limitations": [],
+      "learnings": [],
+      "technologies": [
+        "Diffusion models",
+        "PyTorch"
+      ],
+      "visuals": [
+        {
+          "src": "img/gen/proj-xray.jpg",
+          "alt": "Chest radiograph on a light box beside a wireframe lung model",
+          "caption": "Illustrative image, generated.",
+          "type": "illustration",
+          "evidence": false
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "posture-screening",
+      "title": "Sitting posture screening",
+      "subtitle": "23 pose models benchmarked against expert REBA scoring",
+      "category": "Computer Vision · Research internship",
+      "dimensions": [
+        "ai",
+        "research"
+      ],
+      "year": "2026",
+      "period": "Aug 2026 – Dec 2026",
+      "context": "AI Research Intern (Kerja Praktik)",
+      "featured": false,
+      "pdfLayout": "data",
+      "summary": "Benchmarked 23 pose estimation models from 9 families for ergonomic REBA scoring.",
+      "problem": "Pose estimates feed REBA ergonomic scores; a weak pose model disagrees with the expert.",
+      "role": "Ran the benchmark and selected the model.",
+      "methodology": "23 models from 9 families compared on agreement with expert REBA scoring, memory, and latency.",
+      "architecture": [
+        "Photo",
+        "Pose estimation (23 models, 9 families)",
+        "Keypoints",
+        "REBA score",
+        "Compare with expert"
+      ],
+      "results": [
+        {
+          "label": "Agreement with expert REBA",
+          "before": 67.5,
+          "after": 87.5,
+          "unit": "%",
+          "better": "higher"
+        },
+        {
+          "label": "Final score matches expert (of 8 photos)",
+          "before": 2,
+          "after": 6,
+          "better": "higher"
+        },
+        {
+          "label": "Peak memory",
+          "before": 175,
+          "after": 72,
+          "unit": "MB",
+          "better": "lower",
+          "note": "73 ms per image"
+        }
+      ],
+      "limitations": [
+        "Expert comparison on 8 photos."
+      ],
+      "learnings": [],
+      "technologies": [
+        "Pose estimation",
+        "REBA",
+        "MediaPipe",
+        "Android (Kotlin, Compose)"
+      ],
+      "visuals": [
+        {
+          "src": "img/real/posture-app-result.webp",
+          "alt": "Ergo app result screen: side-view photo with skeleton, joint angles, posture score 3 and low risk",
+          "caption": "Ergo app (Android): joint angles, posture score and advice from one side-view photo.",
+          "type": "app",
+          "evidence": true
+        },
+        {
+          "src": "img/real/posture-app-home.webp",
+          "alt": "Ergo app home screen with REBA General, RULA Seated and RULA Child modes",
+          "caption": "Ergo app home: REBA General, RULA Seated and RULA Child modes.",
+          "type": "app",
+          "evidence": true
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "cinema-forecasting",
+      "title": "Cinema ticket demand",
+      "subtitle": "Seven days of sales from three days of release data",
+      "category": "Forecasting · Competition",
+      "dimensions": [
+        "ai"
+      ],
+      "year": "2026",
+      "period": "Sep 2026 – Nov 2026",
+      "context": "1st Honorable Mention, JOINTS x INSPIRE 2026 Data Science Competition, Universitas Gadjah Mada",
+      "featured": false,
+      "pdfLayout": "data",
+      "summary": "Forecast 7-day ticket sales per film and cinema cluster from 3 days of release data (72,611 predictions).",
+      "problem": "Predict a week of ticket sales per film and cinema cluster from only the first three days.",
+      "role": "",
+      "methodology": "Sliding-window episodes, a zero-sales classifier, gradient boosting, and external holiday and box office data.",
+      "architecture": [
+        "3 days of release data",
+        "Sliding-window episodes",
+        "Zero-sales classifier (AUC 0.93)",
+        "Gradient boosting + holidays + box office",
+        "72,611 predictions"
+      ],
+      "results": [
+        {
+          "label": "Private leaderboard rank",
+          "after": 5,
+          "unit": "th",
+          "better": "lower"
+        },
+        {
+          "label": "MASE, private",
+          "after": 0.3499,
+          "better": "lower"
+        },
+        {
+          "label": "Error vs naive last-day baseline",
+          "after": 64,
+          "unit": "% lower",
+          "better": "higher",
+          "note": "internal validation"
+        },
+        {
+          "label": "Zero-sales classifier AUC",
+          "after": 0.93,
+          "better": "higher"
+        }
+      ],
+      "limitations": [],
+      "learnings": [],
+      "technologies": [
+        "Gradient Boosting",
+        "Time Series Forecasting",
+        "Feature Engineering"
+      ],
+      "visuals": [
+        {
+          "src": "img/real/cinema-deck.webp",
+          "alt": "Competition deck cover: cinema ticket sales analysis and forecast, with a red cinema seat",
+          "caption": "Competition deck cover, JOINTS x INSPIRE 2026.",
+          "type": "deck",
+          "evidence": true
+        },
+        {
+          "src": "img/real/cinema-pipeline.webp",
+          "alt": "Slide with the forecasting pipeline from data to submission",
+          "caption": "The pipeline: bottom-up model, national market context, zero-gate, final correction.",
+          "type": "deck",
+          "evidence": true
+        },
+        {
+          "src": "img/real/cinema-planning.webp",
+          "alt": "Slide on using the forecast to plan shows, promotion, staff and screens",
+          "caption": "How the forecast feeds cinema planning.",
+          "type": "deck",
+          "evidence": true
+        },
+        {
+          "src": "img/cert/joints.jpg",
+          "alt": "JOINTS x INSPIRE 2026 certificate",
+          "caption": "Certificate, JOINTS x INSPIRE 2026.",
+          "type": "certificate",
+          "evidence": true
+        }
+      ],
+      "links": [
+        {
+          "label": "Competition deck (PDF)",
+          "href": "decks/joints-inspire-2026.pdf"
+        }
+      ]
+    },
+    {
+      "id": "paddy-property",
+      "title": "Paddy fields and property prices",
+      "subtitle": "Satellite segmentation and text regression",
+      "category": "Computer Vision · NLP · Competition",
+      "dimensions": [
+        "ai"
+      ],
+      "year": "2026",
+      "period": "Aug 2026 – Sep 2026",
+      "context": "Finalist, Hology 9.0 Data Mining Competition, Universitas Brawijaya (Team Lead)",
+      "featured": false,
+      "pdfLayout": "systems",
+      "summary": "A 4-model segmentation ensemble for paddy field mapping on Pleiades satellite tiles, and transformer regressors on property listing text.",
+      "problem": "Map paddy fields on satellite tiles; predict property prices from listing descriptions.",
+      "role": "Team lead.",
+      "methodology": "DINOv3, UNet++, UPerNet Swin-L, and Mask2Former ensemble with flip TTA and morphological post-processing. DeBERTa-v3 and ModernBERT regressors fine-tuned on 14,640 listings.",
+      "architecture": [
+        "Pleiades satellite tiles",
+        "DINOv3 · UNet++ · UPerNet Swin-L · Mask2Former",
+        "Flip TTA",
+        "Morphological post-processing"
+      ],
+      "results": [
+        {
+          "label": "Segmentation IoU",
+          "after": 0.969,
+          "better": "higher"
+        },
+        {
+          "label": "Property price MAE",
+          "before": 398141,
+          "after": 313285,
+          "better": "lower",
+          "note": "TF-IDF baseline (out-of-fold) vs public leaderboard"
+        }
+      ],
+      "limitations": [],
+      "learnings": [],
+      "technologies": [
+        "DINOv3",
+        "UNet++",
+        "UPerNet",
+        "Mask2Former",
+        "DeBERTa-v3",
+        "ModernBERT"
+      ],
+      "visuals": [
+        {
+          "src": "img/real/paddy-tile.webp",
+          "alt": "Satellite tile of paddy fields and a village",
+          "caption": "Satellite tile from the paddy segmentation data.",
+          "type": "figure",
+          "evidence": true
+        },
+        {
+          "src": "img/real/paddy-overlap.webp",
+          "alt": "Satellite tile with a highlighted overlap region",
+          "caption": "Overlapping tiles used when stitching predictions.",
+          "type": "figure",
+          "evidence": true
+        },
+        {
+          "src": "img/cert/hology.jpg",
+          "alt": "Hology 9.0 finalist certificate",
+          "caption": "Certificate, Hology 9.0 finalist.",
+          "type": "certificate",
+          "evidence": true
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "go-judi",
+      "title": "GO-JUDI",
+      "subtitle": "Online gambling promotion detection with web mining",
+      "category": "Web Mining · Competition",
+      "dimensions": [
+        "systems",
+        "ai"
+      ],
+      "year": "2026",
+      "period": "Jul 2026 – Aug 2026",
+      "context": "ITS Delegate, GEMASTIK 2026 Data Mining Division (Team Lead)",
+      "featured": false,
+      "pdfLayout": "systems",
+      "summary": "A triage pipeline over 21,192 crawled pages from 972 domains that prioritizes hidden high-risk domains for review.",
+      "problem": "Find gambling promotion hidden across many domains with few labels.",
+      "role": "Team lead.",
+      "methodology": "Web crawling, weak supervision, LLM labelling, link-graph features, and Positive-Unlabeled ranking.",
+      "architecture": [
+        "Crawl: 21,192 pages, 972 domains",
+        "Weak supervision + LLM labelling",
+        "Link-graph features",
+        "PU ranking",
+        "Review queue"
+      ],
+      "results": [
+        {
+          "label": "F1, link-feature model",
+          "after": 0.956,
+          "better": "higher"
+        },
+        {
+          "label": "PR-AUC, PU ranking",
+          "after": 0.955,
+          "better": "higher"
+        }
+      ],
+      "limitations": [],
+      "learnings": [],
+      "technologies": [
+        "Web Crawling",
+        "Weak Supervision",
+        "Graph Features",
+        "PU Learning",
+        "LLM Labeling"
+      ],
+      "visuals": [],
+      "links": []
+    },
+    {
+      "id": "customer-analytics",
+      "title": "Customer experience analytics",
+      "subtitle": "From 96,353 reviews to a warehouse and dashboard",
+      "category": "Data Engineering · Academic",
+      "dimensions": [
+        "systems"
+      ],
+      "year": "2026",
+      "period": "Jun 2026",
+      "context": "Laboratory Final Project, solo",
+      "featured": false,
+      "pdfLayout": "systems",
+      "summary": "An Airflow and PySpark pipeline turning 96,353 e-commerce reviews from 2,956 sellers into 11 warehouse tables behind a dashboard.",
+      "problem": "Find sellers who drive bad customer experience from raw reviews and orders.",
+      "role": "Solo.",
+      "methodology": "Airflow orchestration, PySpark transforms, ClickHouse warehouse, Metabase dashboard, clustering, and a complaint classifier chosen for cost.",
+      "architecture": [
+        "96,353 reviews, 2,956 sellers",
+        "Airflow + PySpark",
+        "ClickHouse, 11 tables",
+        "Clustering + complaint classifier",
+        "Metabase dashboard"
+      ],
+      "results": [
+        {
+          "label": "Critical sellers flagged",
+          "after": 98,
+          "better": "higher",
+          "note": "80.2% late-delivery rate"
+        },
+        {
+          "label": "TF-IDF classifier accuracy",
+          "after": 0.913,
+          "better": "higher",
+          "note": "0.13 min on CPU"
+        },
+        {
+          "label": "Transformer accuracy (not chosen)",
+          "after": 0.973,
+          "better": "higher",
+          "note": "20.35 min on GPU"
+        }
+      ],
+      "limitations": [
+        "Chose the lower-accuracy TF-IDF model on purpose, to keep scheduled runs cheap."
+      ],
+      "learnings": [],
+      "technologies": [
+        "Apache Airflow",
+        "PySpark",
+        "ClickHouse",
+        "Metabase",
+        "Docker",
+        "scikit-learn"
+      ],
+      "visuals": [],
+      "links": []
+    },
+    {
+      "id": "mapan",
+      "title": "MAPAN",
+      "subtitle": "Poverty mapping dashboard with retrieval-augmented generation",
+      "category": "Deep Learning · NLP · Academic",
+      "dimensions": [
+        "product",
+        "ai"
+      ],
+      "year": "2026",
+      "period": "2026",
+      "context": "Deep Learning and NLP Course Project",
+      "featured": false,
+      "pdfLayout": "product",
+      "summary": "Forecasts East Java poverty rates from satellite image features and news topics, with a RAG assistant over 70,493 document chunks.",
+      "problem": "Track poverty between official surveys, and let users ask questions about it.",
+      "role": "",
+      "methodology": "GRU over CNN satellite image features and news topic signals; hybrid FAISS and BM25 retrieval with a 4-bit Qwen2.5-7B; FastAPI backend and Next.js front end.",
+      "architecture": [
+        "Satellite imagery → CNN features",
+        "News topic signals",
+        "GRU forecaster",
+        "FAISS + BM25 over 70,493 chunks",
+        "Qwen2.5-7B (4-bit) · FastAPI · Next.js"
+      ],
+      "results": [
+        {
+          "label": "Poverty forecast R²",
+          "after": 0.964,
+          "better": "higher"
+        },
+        {
+          "label": "RAG answer time",
+          "after": 2.47,
+          "unit": "s",
+          "better": "lower"
+        }
+      ],
+      "limitations": [],
+      "learnings": [],
+      "technologies": [
+        "GRU",
+        "CNN",
+        "FAISS",
+        "BM25",
+        "Qwen2.5-7B",
+        "FastAPI",
+        "Next.js"
+      ],
+      "visuals": [
+        {
+          "src": "img/real/mapan-dashboard.webp",
+          "alt": "Poverty mapping dashboard with a map of East Java",
+          "caption": "The MAPAN dashboard: regional poverty risk map.",
+          "type": "product",
+          "evidence": true
+        },
+        {
+          "src": "img/real/mapan-detail.webp",
+          "alt": "Dashboard detail panel for one district",
+          "caption": "District detail view in the dashboard.",
+          "type": "product",
+          "evidence": true
+        }
+      ],
+      "links": []
+    },
+    {
+      "id": "javanese-ocr",
+      "title": "Javanese script OCR",
+      "subtitle": "Segmentation, an ensemble classifier, and transliteration",
+      "category": "Computer Vision · Academic",
+      "dimensions": [
+        "ai",
+        "product"
+      ],
+      "year": "2025",
+      "period": "Dec 2025",
+      "context": "Machine Learning Course Project",
+      "featured": false,
+      "pdfLayout": "product",
+      "summary": "An end-to-end OCR pipeline for 49 Javanese character classes with a public web demo.",
+      "problem": "Read Aksara Jawa from images and transliterate it.",
+      "role": "",
+      "methodology": "YOLOv8 segmentation, CNN and SVM ensemble classification, rule-based transliteration, deployed on Hugging Face Spaces.",
+      "architecture": [
+        "Image",
+        "YOLOv8 segmentation",
+        "CNN + SVM ensemble, 49 classes",
+        "Rule-based transliteration",
+        "Hugging Face Spaces demo"
+      ],
+      "results": [
+        {
+          "label": "Accuracy, base characters",
+          "before": 97.9,
+          "after": 98.4,
+          "unit": "%",
+          "better": "higher",
+          "note": "best single model vs ensemble"
+        },
+        {
+          "label": "Accuracy, paired characters",
+          "after": 99.4,
+          "unit": "%",
+          "better": "higher"
+        }
+      ],
+      "limitations": [],
+      "learnings": [],
+      "technologies": [
+        "PyTorch",
+        "scikit-learn",
+        "OpenCV",
+        "YOLOv8",
+        "Hugging Face Spaces"
+      ],
+      "visuals": [
+        {
+          "src": "img/gen/proj-manuscript.jpg",
+          "alt": "Out-of-focus palm-leaf manuscript under soft light",
+          "caption": "Illustrative image, generated. Script not legible by design.",
+          "type": "illustration",
+          "evidence": false
+        }
+      ],
+      "links": []
+    }
+  ],
+  "research": {
+    "intro": "Questions I keep returning to, each tied to a project with measured results.",
+    "questions": [
+      {
+        "question": "Can segmentation survive the scan that is missing?",
+        "method": "Train across all 15 MRI sequence combinations; test on held-out patients over 3 seeds.",
+        "project": "brain-tumor-segmentation"
+      },
+      {
+        "question": "Can foundation-model embeddings forget where a photo came from?",
+        "method": "Erase the cross-model source residual without labels, then cluster.",
+        "project": "cmre-sentra"
+      },
+      {
+        "question": "Can docking stop rewarding big pockets?",
+        "method": "Contrastive reweighting against property-matched decoys.",
+        "project": "cd-ter"
+      },
+      {
+        "question": "When does a cheaper model answer well enough?",
+        "method": "Execution-verified routing across three open-weight models.",
+        "project": "llm-routing"
+      },
+      {
+        "question": "How much can preprocessing alone lift a frozen diffusion model?",
+        "method": "Training-free preprocessing, 80 held-out patients.",
+        "project": "xray-to-ct"
+      }
+    ],
+    "publications": [
+      {
+        "title": "CMRE: Cross-Model Residual Erasure for source-bias-robust image clustering",
+        "status": "Scientific paper written for Satria Data 2026; not listed as published.",
+        "project": "cmre-sentra"
+      }
+    ]
+  },
+  "capabilities": [
+    {
+      "id": "ai",
+      "title": "AI & Machine Learning",
+      "items": [
+        "Supervised and unsupervised learning",
+        "Deep learning",
+        "Gradient boosting and ensembling",
+        "Model evaluation and calibration",
+        "Explainable AI",
+        "Computer vision",
+        "Medical imaging",
+        "NLP, LLMs, RAG",
+        "Time series forecasting",
+        "Reinforcement learning"
+      ]
+    },
+    {
+      "id": "research",
+      "title": "Research & Scientific Computing",
+      "items": [
+        "Experiment design",
+        "Validation that tracks the test",
+        "Significance testing over seeds",
+        "Structure-based drug discovery (BioEmu, OpenMM, AutoDock Vina, RDKit)",
+        "Scientific writing"
+      ]
+    },
+    {
+      "id": "systems",
+      "title": "Software Engineering",
+      "items": [
+        "Python, SQL, JavaScript and TypeScript, C#",
+        "REST APIs with FastAPI",
+        "Docker",
+        "Cloud GPU training and serving (Modal)",
+        "Web applications",
+        "Git, Linux"
+      ]
+    },
+    {
+      "id": "product",
+      "title": "Data & Analytics",
+      "items": [
+        "Data analysis and visualization",
+        "ETL and orchestration (Airflow)",
+        "Distributed processing (PySpark)",
+        "Warehousing (ClickHouse)",
+        "Web scraping",
+        "Dashboards (Metabase)"
+      ]
+    }
+  ],
+  "alsoWorkedWith": [
+    "ROS 2 robotics",
+    "Unity and WebXR",
+    "Cybersecurity fundamentals",
+    "Visual design"
+  ],
+  "achievements": [
+    {
+      "year": "2026",
+      "title": "1st Place (Juara 1)",
+      "event": "Machine Learning Competition, DateraQuest 2.0",
+      "org": "Institut Teknologi Sumatera",
+      "lead": true,
+      "project": "plant-classification",
+      "image": {
+        "src": "img/cert/datera.jpg",
+        "alt": "DateraQuest 2.0 1st place certificate"
+      }
+    },
+    {
+      "year": "2026",
+      "title": "1st Honorable Mention",
+      "event": "Big Data Challenge, Satria Data 2026",
+      "org": "Kemdiktisaintek",
+      "lead": true,
+      "project": "cmre-sentra",
+      "image": {
+        "src": "img/cert/satriadata.jpg",
+        "alt": "Satria Data 2026 award certificate"
+      }
+    },
+    {
+      "year": "2026",
+      "title": "1st Honorable Mention",
+      "event": "JOINTS x INSPIRE 2026 Data Science Competition",
+      "org": "Universitas Gadjah Mada",
+      "lead": false,
+      "project": "cinema-forecasting",
+      "image": {
+        "src": "img/cert/joints.jpg",
+        "alt": "JOINTS x INSPIRE 2026 certificate"
+      }
+    },
+    {
+      "year": "2026",
+      "title": "Finalist",
+      "event": "Hology 9.0 Data Mining Competition",
+      "org": "Universitas Brawijaya",
+      "lead": true,
+      "project": "paddy-property",
+      "image": {
+        "src": "img/cert/hology.jpg",
+        "alt": "Hology 9.0 finalist certificate"
+      }
+    },
+    {
+      "year": "2026",
+      "title": "Semifinalist",
+      "event": "Datathon 2026",
+      "org": "Universitas Indonesia",
+      "lead": false,
+      "project": "osteojepa"
+    },
+    {
+      "year": "2026",
+      "title": "ITS Delegate",
+      "event": "GEMASTIK 2026, Data Mining Division",
+      "org": "",
+      "lead": true,
+      "project": "go-judi"
+    }
+  ],
+  "certifications": [
+    {
+      "year": "2025",
+      "title": "Cybersecurity Foundation",
+      "org": "Palo Alto Networks Academy"
+    },
+    {
+      "year": "2025",
+      "title": "Leadership and Self-Management Training, Basic (LKMM TD)",
+      "org": "FTEIC ITS"
+    },
+    {
+      "year": "2024",
+      "title": "Leadership and Self-Management Training, Pre-Basic (LKMM Pra-TD)",
+      "org": "FTEIC ITS"
+    },
+    {
+      "year": "2024",
+      "title": "Scientific Writing Training, Basic (PKTI-TD)",
+      "org": ""
+    },
+    {
+      "year": "2024",
+      "title": "Student Entrepreneurship Skills Training, Basic (LKMW-TD)",
+      "org": ""
+    }
+  ]
+}
