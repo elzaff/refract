@@ -15,7 +15,7 @@
       "preset": "professional",
       "format": "technical",
       "pages": 8,
-      "bytes": 6149812
+      "bytes": 6799074
     },
     {
       "file": "pdf/Fazle-Portfolio-research-visual.pdf",
@@ -31,7 +31,7 @@
       "preset": "research",
       "format": "technical",
       "pages": 10,
-      "bytes": 8301445
+      "bytes": 8625197
     },
     {
       "file": "pdf/Fazle-Portfolio-complete-visual.pdf",
@@ -47,7 +47,7 @@
       "preset": "complete",
       "format": "technical",
       "pages": 20,
-      "bytes": 20158496
+      "bytes": 21051651
     },
     {
       "file": "pdf/Fazle-CaseStudy-cmre-sentra.pdf",
@@ -55,7 +55,7 @@
       "project": "cmre-sentra",
       "format": "technical",
       "pages": 1,
-      "bytes": 2227620
+      "bytes": 2292482
     },
     {
       "file": "pdf/Fazle-CaseStudy-plant-classification.pdf",
@@ -63,7 +63,7 @@
       "project": "plant-classification",
       "format": "technical",
       "pages": 1,
-      "bytes": 630447
+      "bytes": 986623
     },
     {
       "file": "pdf/Fazle-CaseStudy-osteojepa.pdf",
@@ -71,7 +71,7 @@
       "project": "osteojepa",
       "format": "technical",
       "pages": 1,
-      "bytes": 470962
+      "bytes": 508794
     },
     {
       "file": "pdf/Fazle-CaseStudy-brain-tumor-segmentation.pdf",
@@ -79,7 +79,7 @@
       "project": "brain-tumor-segmentation",
       "format": "technical",
       "pages": 1,
-      "bytes": 1368463
+      "bytes": 1456972
     },
     {
       "file": "pdf/Fazle-CaseStudy-llm-routing.pdf",
@@ -87,7 +87,7 @@
       "project": "llm-routing",
       "format": "technical",
       "pages": 1,
-      "bytes": 410976
+      "bytes": 458046
     },
     {
       "file": "pdf/Fazle-CaseStudy-cd-ter.pdf",
@@ -95,7 +95,7 @@
       "project": "cd-ter",
       "format": "technical",
       "pages": 1,
-      "bytes": 446389
+      "bytes": 505643
     },
     {
       "file": "pdf/Fazle-CaseStudy-xray-to-ct.pdf",
@@ -103,7 +103,7 @@
       "project": "xray-to-ct",
       "format": "technical",
       "pages": 1,
-      "bytes": 400156
+      "bytes": 462398
     },
     {
       "file": "pdf/Fazle-CaseStudy-posture-screening.pdf",
@@ -111,7 +111,7 @@
       "project": "posture-screening",
       "format": "technical",
       "pages": 1,
-      "bytes": 791179
+      "bytes": 837868
     },
     {
       "file": "pdf/Fazle-CaseStudy-cinema-forecasting.pdf",
@@ -119,7 +119,7 @@
       "project": "cinema-forecasting",
       "format": "technical",
       "pages": 1,
-      "bytes": 2598031
+      "bytes": 2644715
     },
     {
       "file": "pdf/Fazle-CaseStudy-paddy-property.pdf",
@@ -127,7 +127,7 @@
       "project": "paddy-property",
       "format": "technical",
       "pages": 1,
-      "bytes": 4353180
+      "bytes": 4356103
     },
     {
       "file": "pdf/Fazle-CaseStudy-go-judi.pdf",
@@ -135,7 +135,7 @@
       "project": "go-judi",
       "format": "technical",
       "pages": 1,
-      "bytes": 383718
+      "bytes": 430785
     },
     {
       "file": "pdf/Fazle-CaseStudy-customer-analytics.pdf",
@@ -143,7 +143,7 @@
       "project": "customer-analytics",
       "format": "technical",
       "pages": 1,
-      "bytes": 432421
+      "bytes": 479504
     },
     {
       "file": "pdf/Fazle-CaseStudy-mapan.pdf",
@@ -151,7 +151,7 @@
       "project": "mapan",
       "format": "technical",
       "pages": 1,
-      "bytes": 1247791
+      "bytes": 1362502
     },
     {
       "file": "pdf/Fazle-CaseStudy-javanese-ocr.pdf",
@@ -159,7 +159,7 @@
       "project": "javanese-ocr",
       "format": "technical",
       "pages": 1,
-      "bytes": 399430
+      "bytes": 449060
     }
   ]
 }

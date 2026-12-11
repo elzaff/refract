@@ -197,7 +197,7 @@ function slide(p: Project) {
 
 function projectTechnical(p: Project) {
   return `<article class="tc" style="${themeVars(p)}">
-    <header class="tc-band" style="--bg-img:url('${slideBg(p)}')">
+    <header class="tc-band"><div class="tc-band-bg" style="background-image:url('${slideBg(p)}')"></div>
       ${chips(p)}
       <h2>${esc(p.title)}</h2>
       <p class="sl-sub">${esc(p.subtitle)}</p>
@@ -220,7 +220,7 @@ function projectTechnical(p: Project) {
 
 function projectTechnicalConcise(p: Project) {
   return `<article class="tc tc-half" style="${themeVars(p)}">
-    <header class="tc-band" style="--bg-img:url('${slideBg(p)}')">
+    <header class="tc-band"><div class="tc-band-bg" style="background-image:url('${slideBg(p)}')"></div>
       ${chips(p)}
       <h2>${esc(p.title)}</h2>
       <p class="sl-sub">${esc(p.subtitle)}</p>
